@@ -1,0 +1,4 @@
+﻿id,text,option1,option2,option3,option4,correct,points
+1,"Какой язык используется для создания графического интерфейса в этом приложении?",Python,Java,C++,PHP,1,1
+2,"Какая библиотека используется для построения графического интерфейса?",Pandas,Tkinter,NumPy,Matplotlib,2,1
+3,"Какой виджет позволяет выбрать один вариант из нескольких?",Radiobutton,Entry,Progressbar,Label,1,1
